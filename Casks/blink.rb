@@ -1,6 +1,6 @@
 cask "blink" do
-  version "0.2.0"
-  sha256 "ad06660415ab124eed33397941686905cd366d9296c10011547c8beb159807fe"
+  version "0.3.0"
+  sha256 "d6b5723c0edce1718fe167d58da44dbe8bf1446bf10ad101c27c7a8c09ddcfe2"
 
   url "https://github.com/blink-macos/blink/releases/download/v#{version}/Blink-#{version}.dmg"
   name "Blink"
