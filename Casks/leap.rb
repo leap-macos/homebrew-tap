@@ -1,10 +1,10 @@
 cask "leap" do
-  version "0.4.0"
-  sha256 "35bf6fd6021af41ec25f5ac04411d3ec4552bad660d43723f612fd8c40932ed0"
+  version "0.4.1"
+  sha256 "41143ff4f25f79619c288131460b8a58706867c91b36dcd1536db555826832d4"
 
   url "https://github.com/leap-macos/leap/releases/download/v#{version}/Leap-#{version}.dmg"
   name "Leap"
-  desc "Instant switching between Spaces and apps"
+  desc "Instant switching between Spaces"
   homepage "https://github.com/leap-macos/leap"
 
   auto_updates true
