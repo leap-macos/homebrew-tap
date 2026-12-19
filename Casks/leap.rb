@@ -1,6 +1,6 @@
 cask "leap" do
-  version "0.5.1"
-  sha256 "61764633e0c9962074a6f59cb7b158e87e95feea51c9596039ecfe5290d18279"
+  version "0.6.0"
+  sha256 "236b3e011faa0bf8b7c275b11845cd541af6c48ab62eb37619284ea46244900f"
 
   url "https://github.com/leap-macos/leap/releases/download/v#{version}/Leap-#{version}.dmg"
   name "Leap"
